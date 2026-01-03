@@ -79,7 +79,7 @@ def procesa_imagen(frame):
         # else:
         #     cv2.circle(frame, (cx, cy), 5, (255, 0, 0), -1)
 
-    return frame
+    return cv2.cvtColor(frame, cv2.COLOR_RGB2BGR)
 
 
 procesa_video('videos/gol_mundial.mp4')
