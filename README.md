@@ -21,8 +21,7 @@ El sistema procesa el flujo de vídeo y aplica tres capas de inteligencia visual
 ## 🛠️ Tecnologías utilizadas
 
 * **Lenguaje:** Python
-* **Visión Artificial:** OpenCV / Ultralytics (YOLO)
-* **Lógica de Color:** Análisis de histogramas / K-Means Clustering
-* **Seguimiento:** Sort/ByteTrack (para mantener la ID de los jugadores)
+* **Visión Artificial:** OpenCV 
+* **Lógica de Color:** Análisis de color
 
 ---
